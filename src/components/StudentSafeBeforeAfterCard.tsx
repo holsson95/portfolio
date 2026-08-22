@@ -134,7 +134,7 @@ export function StudentSafeBeforeAfterCard({ project }: { project: Project }) {
 
       <div className="px-6 py-8 sm:px-8 sm:py-9">
         <div className="flex flex-col items-center gap-6 sm:flex-row sm:items-stretch sm:gap-8">
-          <div className="flex flex-col items-center gap-5 rounded-panel border border-red-100 bg-red-50/60 p-5">
+          <div className="flex w-full flex-col items-center gap-5 rounded-panel border border-red-100 bg-red-50/60 p-5 sm:w-auto">
             <span className="rounded-full bg-red-100 px-3 py-1 text-xs font-bold uppercase tracking-wide text-red-600">
               Before
             </span>
@@ -159,7 +159,7 @@ export function StudentSafeBeforeAfterCard({ project }: { project: Project }) {
             </div>
           </div>
 
-          <div className="flex shrink-0 flex-col items-center justify-center gap-2">
+          <div className="flex w-full shrink-0 flex-col items-center justify-center gap-2 sm:w-auto">
             <RightArrowIcon className="hidden h-6 w-10 text-platform sm:block" />
             <DownArrowIcon className="h-6 w-6 text-platform sm:hidden" />
             <span className="whitespace-nowrap rounded-full bg-platform px-3 py-1 text-xs font-bold text-white">
@@ -167,7 +167,7 @@ export function StudentSafeBeforeAfterCard({ project }: { project: Project }) {
             </span>
           </div>
 
-          <div className="flex min-w-0 flex-1 flex-col items-center gap-4 rounded-panel border border-emerald-100 bg-emerald-50/60 p-5 sm:items-start">
+          <div className="flex w-full min-w-0 flex-1 flex-col items-center gap-4 rounded-panel border border-emerald-100 bg-emerald-50/60 p-5 sm:w-auto sm:items-start">
             <span className="rounded-full bg-emerald-100 px-3 py-1 text-xs font-bold uppercase tracking-wide text-platform">
               After
             </span>

@@ -91,7 +91,7 @@ export function MyThaiTaxesStatsCard({ project }: { project: Project }) {
 
       <div className="px-6 py-8 sm:px-8 sm:py-9">
         <div className="flex flex-col items-center gap-8 rounded-panel border border-border bg-bg p-6 sm:flex-row sm:items-stretch">
-          <div className="flex shrink-0 flex-col items-center justify-center gap-1 sm:border-r sm:border-border sm:pr-8">
+          <div className="flex w-full shrink-0 flex-col items-center justify-center gap-1 sm:w-auto sm:border-r sm:border-border sm:pr-8">
             <span className="font-display text-5xl font-semibold text-platform">26x</span>
             <span className="max-w-[160px] text-center text-xs text-muted">
               growth in daily search impressions over 3 months
@@ -112,8 +112,8 @@ export function MyThaiTaxesStatsCard({ project }: { project: Project }) {
           </div>
         </div>
 
-        <table className="sr-only">
-          <caption>
+        <table className="sr-only table-fixed">
+          <caption className="whitespace-normal">
             Google Search Console daily averages by reporting window, and what shipped just before each one
           </caption>
           <thead>
