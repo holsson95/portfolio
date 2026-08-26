@@ -11,8 +11,8 @@ const links = [
   },
   {
     label: "GitHub",
-    value: "github.com/hannaholsson",
-    href: "https://github.com/hannaholsson",
+    value: "github.com/holsson95",
+    href: "https://github.com/holsson95",
   },
 ];
 
