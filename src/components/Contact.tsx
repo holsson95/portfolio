@@ -1,13 +1,13 @@
 const links = [
   {
     label: "Email",
-    value: "hello@hannaholsson.dev",
-    href: "mailto:hello@hannaholsson.dev",
+    value: "hannwill999@gmail.com",
+    href: "hannwill999@gmail.com",
   },
   {
     label: "Upwork",
     value: "upwork.com/freelancers/hannaholsson",
-    href: "https://www.upwork.com/freelancers/hannaholsson",
+    href: "https://www.upwork.com/freelancers/~01f4f1fa0fa05af270?mp_source=share",
   },
   {
     label: "GitHub",
