@@ -87,7 +87,7 @@ export const projects: Project[] = [
     tagline:
       "A district-level EdTech operations system giving teachers, counselors, and admins different slices of the same student data.",
     stack: ["Next.js", "TypeScript", "PostgreSQL", "Row-level security"],
-    role: "Sole developer",
+    role: "Full-stack developer",
     liveUrl: "https://studentsafe-demo-1.onrender.com/",
     problem:
       "A district-level EdTech operations system needed to give teachers, counselors, and administrators different slices of the same student data, without ever letting a teacher see another school's records, or a counselor see grades outside their caseload.",
